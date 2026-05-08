@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="image-container">
+        <div class="todo-panel">
+            <div class="title-button-container">
+                <h1>TODO</h1>
+                <button type="button" class="dark-mode" aria-label="Switch to dark theme" aria-pressed="false"></button>
+            </div>
+
+            <div class="todo-input-row">
+                <span class="todo-circle todo-circle--static" aria-hidden="true"></span>
+                <input type="text" class="todo-text-input" placeholder="Create a new todo..." autocomplete="off">
+            </div>
+
+           
+        </div>
+    </div>
+
+    <div class="tasks-container">
+        <ul class="tasks-list" id="tasks-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
